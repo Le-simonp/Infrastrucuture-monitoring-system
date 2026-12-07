@@ -40,10 +40,6 @@ Buka http://localhost:9090/targets, semua harus berstatus **UP**.
 Aturan ada di `prometheus/alert.rules.yml` (InstanceDown, HighCPU, HighMemory, DiskAlmostFull).
 Atur tujuan notifikasi (webhook/Telegram/email) di `alertmanager/alertmanager.yml`.
 
-## Catatan platform
-
-- **Linux**: jalan langsung.
-- **Windows/macOS (Docker Desktop)**: Node Exporter dan cAdvisor membaca VM Docker, bukan host Windows aslinya. Untuk host Windows pakai `windows_exporter`, lalu tambahkan sebagai target di Prometheus.
 
 ## Struktur
 
