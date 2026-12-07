@@ -21,8 +21,6 @@ docker compose ps
 | Prometheus    | http://localhost:9090  |
 | Alertmanager  | http://localhost:9093  |
 
-Login Grafana: lihat `.env` (ganti password sebelum dipakai serius).
-Dashboard **Infrastructure Overview** otomatis muncul di folder *Infrastructure*.
 Untuk dashboard lebih lengkap: Grafana > Dashboards > Import > ID **1860** (Node Exporter Full).
 
 ## Cek target
